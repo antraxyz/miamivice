@@ -12,6 +12,9 @@ $navi-color: #c9c9d6;
 $navi-background: #0b0b10;
 $navi-right-gradient: #ff4d8d;
 
+// background of the whole page (behind the navi frame, top bar and main frame)
+$page-background: #1c1023;
+
 // foreground (text) color of the pointer in navi frame
 $navi-pointer-color: #fff;
 
@@ -101,7 +104,8 @@ $enable-shadows: true;
 $enable-transitions: true;
 
 $primary: #ff4d8d;
-$secondary: #22d3ee;
+$secondary: #ff8fc1;
+$accent-cyan: #22d3ee;
 
 $btn-border-radius: 0.5rem;
 $btn-line-height: 1.15;

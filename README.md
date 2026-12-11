@@ -36,3 +36,7 @@ npx rtlcss css/theme.css css/theme.rtl.css
 ## License
 
 This theme is licensed under the GNU General Public License v2.0 only (`GPL-2.0-only`). See the `LICENSE` file for the full text.
+
+## Icons
+
+The icons in `img/bi/` are from [Bootstrap Icons](https://icons.getbootstrap.com/), licensed under the MIT License (Copyright (c) 2019-2024 The Bootstrap Authors).

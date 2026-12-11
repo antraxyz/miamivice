@@ -1,3 +1,9 @@
+@mixin bi-icon($name) {
+  background-color: currentColor;
+  -webkit-mask: url('../img/bi/#{$name}.svg') center / contain no-repeat;
+  mask: url('../img/bi/#{$name}.svg') center / contain no-repeat;
+}
+
 .icon {
   margin: 0;
   margin-left: 0.3em;
@@ -12,689 +18,689 @@
 }
 
 .ic_asc_order {
-  background-image: url('../img/asc_order.png');
+  @include bi-icon('sort-up');
 }
 
 .ic_b_bookmark {
-  background-image: url('../img/b_bookmark.png');
+  @include bi-icon('bookmark');
 }
 
 .ic_b_browse {
-  background-image: url('../img/b_browse.png');
+  @include bi-icon('table');
 }
 
 .ic_b_calendar {
-  background-image: url('../img/b_calendar.png');
+  @include bi-icon('calendar3');
 }
 
 .ic_b_chart {
-  background-image: url('../img/b_chart.png');
+  @include bi-icon('bar-chart-line');
 }
 
 .ic_b_close {
-  background-image: url('../img/b_close.png');
+  @include bi-icon('x-lg');
 }
 
 .ic_b_column_add {
-  background-image: url('../img/b_column_add.png');
+  @include bi-icon('columns-gap');
 }
 
 .ic_b_comment {
-  background-image: url('../img/b_comment.png');
+  @include bi-icon('chat-left-text');
 }
 
 .ic_b_dbstatistics {
-  background-image: url('../img/b_dbstatistics.png');
+  @include bi-icon('graph-up');
 }
 
 .ic_b_deltbl {
-  background-image: url('../img/b_deltbl.png');
+  @include bi-icon('trash');
 }
 
 .ic_b_docs {
-  background-image: url('../img/b_docs.png');
+  @include bi-icon('book');
 }
 
 .ic_b_docsql {
-  background-image: url('../img/b_docsql.png');
+  @include bi-icon('file-earmark-code');
 }
 
 .ic_b_drop {
-  background-image: url('../img/b_drop.png');
+  @include bi-icon('trash');
 }
 
 .ic_b_edit {
-  background-image: url('../img/b_edit.png');
+  @include bi-icon('pencil');
 }
 
 .ic_b_empty {
-  background-image: url('../img/b_empty.png');
+  @include bi-icon('eraser');
 }
 
 .ic_b_engine {
-  background-image: url('../img/b_engine.png');
+  @include bi-icon('gear-wide');
 }
 
 .ic_b_event_add {
-  background-image: url('../img/b_event_add.png');
+  @include bi-icon('calendar-plus');
 }
 
 .ic_b_events {
-  background-image: url('../img/b_events.png');
+  @include bi-icon('calendar-event');
 }
 
 .ic_b_export {
-  background-image: url('../img/b_export.png');
+  @include bi-icon('box-arrow-up');
 }
 
 .ic_b_favorite {
-  background-image: url('../img/b_favorite.png');
+  @include bi-icon('star-fill');
 }
 
 .ic_b_find_replace {
-  background-image: url('../img/b_find_replace.png');
+  @include bi-icon('arrow-left-right');
 }
 
 .ic_b_firstpage {
-  background-image: url('../img/b_firstpage.png');
+  @include bi-icon('chevron-bar-left');
 }
 
 .ic_b_ftext {
-  background-image: url('../img/b_ftext.png');
+  @include bi-icon('file-earmark-text');
 }
 
 .ic_b_globe {
-  background-image: url('../img/b_globe.gif');
+  @include bi-icon('globe');
 }
 
 .ic_b_group {
-  background-image: url('../img/b_group.png');
+  @include bi-icon('people');
 }
 
 .ic_b_help {
-  background-image: url('../img/b_help.png');
+  @include bi-icon('question-circle');
 }
 
 .ic_b_home {
-  background-image: url('../img/b_home.png');
+  @include bi-icon('house');
 }
 
 .ic_b_import {
-  background-image: url('../img/b_import.png');
+  @include bi-icon('box-arrow-in-down');
 }
 
 .ic_b_index {
-  background-image: url('../img/b_index.png');
+  @include bi-icon('key');
 }
 
 .ic_b_index_add {
-  background-image: url('../img/b_index_add.png');
+  @include bi-icon('plus-lg');
 }
 
 .ic_b_inline_edit {
-  background-image: url('../img/b_inline_edit.png');
+  @include bi-icon('pencil-square');
 }
 
 .ic_b_insrow {
-  background-image: url('../img/b_insrow.png');
+  @include bi-icon('plus-square');
 }
 
 .ic_b_lastpage {
-  background-image: url('../img/b_lastpage.png');
+  @include bi-icon('chevron-bar-right');
 }
 
 .ic_b_minus {
-  background-image: url('../img/b_minus.png');
+  @include bi-icon('dash');
 }
 
 .ic_b_more {
-  background-image: url('../img/b_more.png');
+  @include bi-icon('three-dots');
 }
 
 .ic_b_move {
-  background-image: url('../img/b_move.png');
+  @include bi-icon('arrows-move');
 }
 
 .ic_b_newdb {
-  background-image: url('../img/b_newdb.png');
+  @include bi-icon('database-add');
 }
 
 .ic_db_drop {
-  background-image: url('../img/b_deltbl.png');
+  @include bi-icon('trash');
 }
 
 .ic_b_newtbl {
-  background-image: url('../img/b_newtbl.png');
+  @include bi-icon('plus-square');
 }
 
 .ic_b_nextpage {
-  background-image: url('../img/b_nextpage.png');
+  @include bi-icon('chevron-right');
 }
 
 .ic_b_no_favorite {
-  background-image: url('../img/b_no_favorite.png');
+  @include bi-icon('star');
 }
 
 .ic_b_pdfdoc {
-  background-image: url('../img/b_pdfdoc.png');
+  @include bi-icon('file-earmark-pdf');
 }
 
 .ic_b_plugin {
-  background-image: url('../img/b_plugin.png');
+  @include bi-icon('puzzle');
 }
 
 .ic_b_plus {
-  background-image: url('../img/b_plus.png');
+  @include bi-icon('plus-lg');
 }
 
 .ic_b_prevpage {
-  background-image: url('../img/b_prevpage.png');
+  @include bi-icon('chevron-left');
 }
 
 .ic_b_primary {
-  background-image: url('../img/b_primary.png');
+  @include bi-icon('key-fill');
 }
 
 .ic_b_print {
-  background-image: url('../img/b_print.png');
+  @include bi-icon('printer');
 }
 
 .ic_b_props {
-  background-image: url('../img/b_props.png');
+  @include bi-icon('table');
 }
 
 .ic_b_relations {
-  background-image: url('../img/b_relations.png');
+  @include bi-icon('diagram-3');
 }
 
 .ic_b_report {
-  background-image: url('../img/b_report.png');
+  @include bi-icon('file-earmark-bar-graph');
 }
 
 .ic_b_rename {
-  background-image: url('../img/b_rename.svg');
+  @include bi-icon('input-cursor-text');
 }
 
 .ic_b_routine_add {
-  background-image: url('../img/b_routine_add.png');
+  @include bi-icon('braces');
 }
 
 .ic_b_routines {
-  background-image: url('../img/b_routines.png');
+  @include bi-icon('braces');
 }
 
 .ic_b_save {
-  background-image: url('../img/b_save.png');
+  @include bi-icon('floppy');
 }
 
 .ic_b_saveimage {
-  background-image: url('../img/b_saveimage.png');
+  @include bi-icon('download');
 }
 
 .ic_b_sbrowse {
-  background-image: url('../img/b_sbrowse.png');
+  @include bi-icon('table');
 }
 
 .ic_b_sdb {
-  background-image: url('../img/b_sdb.png');
+  @include bi-icon('database');
   width: 10px;
   height: 10px;
 }
 
 .ic_b_search {
-  background-image: url('../img/b_search.png');
+  @include bi-icon('search');
 }
 
 .ic_b_select {
-  background-image: url('../img/b_select.png');
+  @include bi-icon('check2-square');
 }
 
 .ic_b_snewtbl {
-  background-image: url('../img/b_snewtbl.png');
+  @include bi-icon('table');
 }
 
 .ic_b_spatial {
-  background-image: url('../img/b_spatial.png');
+  @include bi-icon('geo-alt');
 }
 
 .ic_b_sql {
-  background-image: url('../img/b_sql.png');
+  @include bi-icon('code-slash');
 }
 
 .ic_b_sqldoc {
-  background-image: url('../img/b_sqldoc.png');
+  @include bi-icon('file-earmark-code');
 }
 
 .ic_b_sqlhelp {
-  background-image: url('../img/b_sqlhelp.png');
+  @include bi-icon('question-circle');
 }
 
 .ic_b_table_add {
-  background-image: url('../img/b_table_add.png');
+  @include bi-icon('plus-square');
 }
 
 .ic_b_tblanalyse {
-  background-image: url('../img/b_tblanalyse.png');
+  @include bi-icon('clipboard-data');
 }
 
 .ic_b_tblexport {
-  background-image: url('../img/b_tblexport.png');
+  @include bi-icon('box-arrow-up');
 }
 
 .ic_b_tblimport {
-  background-image: url('../img/b_tblimport.png');
+  @include bi-icon('box-arrow-in-down');
 }
 
 .ic_b_tblops {
-  background-image: url('../img/b_tblops.png');
+  @include bi-icon('tools');
 }
 
 .ic_b_tbloptimize {
-  background-image: url('../img/b_tbloptimize.png');
+  @include bi-icon('lightning-charge');
 }
 
 .ic_b_tipp {
-  background-image: url('../img/b_tipp.png');
+  @include bi-icon('lightbulb');
 }
 
 .ic_b_trigger_add {
-  background-image: url('../img/b_trigger_add.png');
+  @include bi-icon('lightning');
 }
 
 .ic_b_triggers {
-  background-image: url('../img/b_triggers.png');
+  @include bi-icon('lightning');
 }
 
 .ic_b_undo {
-  background-image: url('../img/b_undo.png');
+  @include bi-icon('arrow-counterclockwise');
 }
 
 .ic_b_unique {
-  background-image: url('../img/b_unique.png');
+  @include bi-icon('fingerprint');
 }
 
 .ic_b_usradd {
-  background-image: url('../img/b_usradd.png');
+  @include bi-icon('person-plus');
 }
 
 .ic_b_usrcheck {
-  background-image: url('../img/b_usrcheck.png');
+  @include bi-icon('person-check');
 }
 
 .ic_b_usrdrop {
-  background-image: url('../img/b_usrdrop.png');
+  @include bi-icon('person-dash');
 }
 
 .ic_b_usredit {
-  background-image: url('../img/b_usredit.png');
+  @include bi-icon('person-gear');
 }
 
 .ic_b_usrlist {
-  background-image: url('../img/b_usrlist.png');
+  @include bi-icon('people');
 }
 
 .ic_b_versions {
-  background-image: url('../img/b_versions.png');
+  @include bi-icon('clock-history');
 }
 
 .ic_b_view {
-  background-image: url('../img/b_view.png');
+  @include bi-icon('eye');
 }
 
 .ic_b_view_add {
-  background-image: url('../img/b_view_add.png');
+  @include bi-icon('eye');
 }
 
 .ic_b_views {
-  background-image: url('../img/b_views.png');
+  @include bi-icon('eye');
 }
 
 .ic_b_left {
-  background-image: url('../img/b_left.png');
+  @include bi-icon('arrow-left');
 }
 
 .ic_b_right {
-  background-image: url('../img/b_right.png');
+  @include bi-icon('arrow-right');
 }
 
 .ic_bd_browse {
-  background-image: url('../img/bd_browse.png');
+  @include bi-icon('table');
 }
 
 .ic_bd_deltbl {
-  background-image: url('../img/bd_deltbl.png');
+  @include bi-icon('trash');
 }
 
 .ic_bd_drop {
-  background-image: url('../img/bd_drop.png');
+  @include bi-icon('trash');
 }
 
 .ic_bd_edit {
-  background-image: url('../img/bd_edit.png');
+  @include bi-icon('pencil');
 }
 
 .ic_bd_empty {
-  background-image: url('../img/bd_empty.png');
+  @include bi-icon('eraser');
 }
 
 .ic_bd_export {
-  background-image: url('../img/bd_export.png');
+  @include bi-icon('box-arrow-up');
 }
 
 .ic_bd_firstpage {
-  background-image: url('../img/bd_firstpage.png');
+  @include bi-icon('chevron-bar-left');
 }
 
 .ic_bd_ftext {
-  background-image: url('../img/bd_ftext.png');
+  @include bi-icon('file-earmark-text');
 }
 
 .ic_bd_index {
-  background-image: url('../img/bd_index.png');
+  @include bi-icon('key');
 }
 
 .ic_bd_insrow {
-  background-image: url('../img/bd_insrow.png');
+  @include bi-icon('plus-square');
 }
 
 .ic_bd_lastpage {
-  background-image: url('../img/bd_lastpage.png');
+  @include bi-icon('chevron-bar-right');
 }
 
 .ic_bd_nextpage {
-  background-image: url('../img/bd_nextpage.png');
+  @include bi-icon('chevron-right');
 }
 
 .ic_bd_prevpage {
-  background-image: url('../img/bd_prevpage.png');
+  @include bi-icon('chevron-left');
 }
 
 .ic_bd_primary {
-  background-image: url('../img/bd_primary.png');
+  @include bi-icon('key-fill');
 }
 
 .ic_bd_routine_add {
-  background-image: url('../img/bd_routine_add.png');
+  @include bi-icon('braces');
 }
 
 .ic_bd_sbrowse {
-  background-image: url('../img/bd_sbrowse.png');
+  @include bi-icon('table');
 }
 
 .ic_bd_select {
-  background-image: url('../img/bd_select.png');
+  @include bi-icon('check2-square');
 }
 
 .ic_bd_spatial {
-  background-image: url('../img/bd_spatial.png');
+  @include bi-icon('geo-alt');
 }
 
 .ic_bd_unique {
-  background-image: url('../img/bd_unique.png');
+  @include bi-icon('fingerprint');
 }
 
 .ic_centralColumns {
-  background-image: url('../img/centralColumns.png');
+  @include bi-icon('columns');
 }
 
 .ic_centralColumns_add {
-  background-image: url('../img/centralColumns_add.png');
+  @include bi-icon('columns-gap');
 }
 
 .ic_centralColumns_delete {
-  background-image: url('../img/centralColumns_delete.png');
+  @include bi-icon('x-square');
 }
 
 .ic_col_drop {
-  background-image: url('../img/col_drop.png');
+  @include bi-icon('trash');
 }
 
 .ic_console {
-  background-image: url('../img/console.png');
+  @include bi-icon('terminal');
 }
 
 .ic_database {
-  background-image: url('../img/database.png');
+  @include bi-icon('database');
 }
 
 .ic_eye {
-  background-image: url('../img/eye.png');
+  @include bi-icon('eye');
 }
 
 .ic_eye_grey {
-  background-image: url('../img/eye_grey.png');
+  @include bi-icon('eye-slash');
 }
 
 .ic_hide {
-  background-image: url('../img/hide.png');
+  @include bi-icon('eye-slash');
 }
 
 .ic_item {
-  background-image: url('../img/item.png');
+  @include bi-icon('dot');
   width: 9px;
   height: 9px;
 }
 
 .ic_lightbulb {
-  background-image: url('../img/lightbulb.png');
+  @include bi-icon('lightbulb');
 }
 
 .ic_lightbulb_off {
-  background-image: url('../img/lightbulb_off.png');
+  @include bi-icon('lightbulb-off');
 }
 
 .ic_more {
-  background-image: url('../img/more.png');
+  @include bi-icon('three-dots');
   width: 13px;
 }
 
 .ic_new_data {
-  background-image: url('../img/new_data.png');
+  @include bi-icon('plus-square');
 }
 
 .ic_new_data_hovered {
-  background-image: url('../img/new_data_hovered.png');
+  @include bi-icon('plus-square');
 }
 
 .ic_new_data_selected {
-  background-image: url('../img/new_data_selected.png');
+  @include bi-icon('plus-square');
 }
 
 .ic_new_data_selected_hovered {
-  background-image: url('../img/new_data_selected_hovered.png');
+  @include bi-icon('plus-square');
 }
 
 .ic_new_struct {
-  background-image: url('../img/new_struct.png');
+  @include bi-icon('plus-square');
 }
 
 .ic_new_struct_hovered {
-  background-image: url('../img/new_struct_hovered.png');
+  @include bi-icon('plus-square');
 }
 
 .ic_new_struct_selected {
-  background-image: url('../img/new_struct_selected.png');
+  @include bi-icon('plus-square');
 }
 
 .ic_new_struct_selected_hovered {
-  background-image: url('../img/new_struct_selected_hovered.png');
+  @include bi-icon('plus-square');
 }
 
 .ic_normalize {
-  background-image: url('../img/normalize.png');
+  @include bi-icon('magic');
 }
 
 .ic_pause {
-  background-image: url('../img/pause.png');
+  @include bi-icon('pause-fill');
 }
 
 .ic_php_sym {
-  background-image: url('../img/php_sym.png');
+  @include bi-icon('filetype-php');
 }
 
 .ic_play {
-  background-image: url('../img/play.png');
+  @include bi-icon('play-fill');
 }
 
 .ic_s_asc {
-  background-image: url('../img/s_asc.png');
+  @include bi-icon('sort-up');
 }
 
 .ic_s_asci {
-  background-image: url('../img/s_asci.png');
+  @include bi-icon('sort-alpha-down');
 }
 
 .ic_s_attention {
-  background-image: url('../img/s_attention.png');
+  @include bi-icon('exclamation-triangle');
 }
 
 .ic_s_cancel {
-  background-image: url('../img/s_cancel.png');
+  @include bi-icon('x-circle');
 }
 
 .ic_s_cancel2 {
-  background-image: url('../img/s_cancel2.png');
+  @include bi-icon('x-octagon');
 }
 
 .ic_s_cog {
-  background-image: url('../img/s_cog.png');
+  @include bi-icon('gear');
 }
 
 .ic_s_collapseall {
-  background-image: url('../img/s_collapseall.png');
+  @include bi-icon('dash-square');
   background-position: center;
 }
 
 .ic_s_db {
-  background-image: url('../img/s_db.png');
+  @include bi-icon('database');
 }
 
 .ic_s_desc {
-  background-image: url('../img/s_desc.png');
+  @include bi-icon('sort-down');
 }
 
 .ic_s_error {
-  background-image: url('../img/s_error.png');
+  @include bi-icon('x-circle-fill');
 }
 
 .ic_s_host {
-  background-image: url('../img/s_host.png');
+  @include bi-icon('hdd-network');
 }
 
 .ic_s_info {
-  background-image: url('../img/s_info.png');
+  @include bi-icon('info-circle');
 }
 
 .ic_s_lang {
-  background-image: url('../img/s_lang.png');
+  @include bi-icon('translate');
 }
 
 .ic_s_link {
-  background-image: url('../img/s_link.png');
+  @include bi-icon('link-45deg');
 }
 
 .ic_s_lock {
-  background-image: url('../img/s_lock.png');
+  @include bi-icon('lock');
 }
 
 .ic_s_unlock {
-  background-image: url('../img/lock_open.png');
+  @include bi-icon('unlock');
 }
 
 .ic_s_loggoff {
-  background-image: url('../img/s_loggoff.png');
+  @include bi-icon('box-arrow-right');
 }
 
 .ic_s_notice {
-  background-image: url('../img/s_notice.png');
+  @include bi-icon('exclamation-triangle');
 }
 
 .ic_s_okay {
-  background-image: url('../img/s_okay.png');
+  @include bi-icon('check-circle');
 }
 
 .ic_s_passwd {
-  background-image: url('../img/s_passwd.png');
+  @include bi-icon('key');
 }
 
 .ic_s_process {
-  background-image: url('../img/s_process.png');
+  @include bi-icon('cpu');
 }
 
 .ic_s_really {
-  background-image: url('../img/s_really.png');
+  @include bi-icon('question-lg');
   width: 11px;
   height: 11px;
 }
 
 .ic_s_reload {
-  background-image: url('../img/s_reload.png');
+  @include bi-icon('arrow-clockwise');
 }
 
 .ic_s_replication {
-  background-image: url('../img/s_replication.png');
+  @include bi-icon('arrow-repeat');
 }
 
 .ic_s_rights {
-  background-image: url('../img/s_rights.png');
+  @include bi-icon('shield-lock');
 }
 
 .ic_s_sortable {
-  background-image: url('../img/s_sortable.png');
+  @include bi-icon('arrow-down-up');
 }
 
 .ic_s_status {
-  background-image: url('../img/s_status.png');
+  @include bi-icon('activity');
 }
 
 .ic_s_success {
-  background-image: url('../img/s_success.png');
+  @include bi-icon('check-circle-fill');
 }
 
 .ic_s_sync {
-  background-image: url('../img/s_sync.png');
+  @include bi-icon('arrow-repeat');
 }
 
 .ic_s_tbl {
-  background-image: url('../img/s_tbl.png');
+  @include bi-icon('table');
 }
 
 .ic_s_theme {
-  background-image: url('../img/s_theme.png');
+  @include bi-icon('palette');
 }
 
 .ic_s_top {
-  background-image: url('../img/s_top.png');
+  @include bi-icon('arrow-up');
 }
 
 .ic_s_unlink {
-  background-image: url('../img/s_unlink.png');
+  @include bi-icon('scissors');
 }
 
 .ic_s_vars {
-  background-image: url('../img/s_vars.png');
+  @include bi-icon('braces');
 }
 
 .ic_s_views {
-  background-image: url('../img/s_views.png');
+  @include bi-icon('eye');
 }
 
 .ic_show {
-  background-image: url('../img/show.png');
+  @include bi-icon('eye');
 }
 
 .ic_window-new {
-  background-image: url('../img/window-new.png');
+  @include bi-icon('box-arrow-up-right');
 }
 
 .ic_ajax_clock_small {
-  background-image: url('../img/ajax_clock_small.gif');
+  @include bi-icon('hourglass-split');
 }
 
 .ic_s_partialtext {
-  background-image: url('../img/s_partialtext.png');
+  @include bi-icon('text-left');
 }
 
 .ic_s_fulltext {
-  background-image: url('../img/s_fulltext.png');
+  @include bi-icon('file-text');
 }

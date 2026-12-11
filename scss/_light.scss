@@ -1,0 +1,641 @@
+// Light scheme, applied automatically when the operating system asks for light mode.
+// Every dark surface of the Miami palette gets a light counterpart, and the pink accents move towards purple.
+
+$light-page: #f4eefc;
+$light-surface: #ffffff;
+$light-surface-alt: #faf7ff;
+$light-surface-header: #ece3fa;
+$light-border: #d6c6ef;
+$light-text: #2a1d3f;
+$light-text-muted: #5d4c78;
+$light-purple: #7c3aed;
+$light-purple-dark: #5b21b6;
+$light-purple-soft: #a78bfa;
+
+// Darker counterparts of the top bar icon colors, so they stay visible on light surfaces
+$topmenu-icon-colors-light: (
+  's_db': #d50000,
+  'b_import': #e65100,
+  'b_export': #b38600,
+  's_tbl': #689f38,
+  'b_sql': #00a65a,
+  's_vars': #00897b,
+  'b_tblops': #00838f,
+  's_asci': #0277bd,
+  's_status': #2962ff,
+  'b_plugin': #304ffe,
+  's_rights': #aa00ff,
+  'b_engine': #c2185b,
+  's_replication': #e91e63,
+  'b_props': #dd2c00,
+  'b_browse': #afb42b,
+  'b_search': #0097a7,
+  'b_insrow': #00963f,
+  'b_tblexport': #ef6c00,
+  'b_tblimport': #d81b60,
+  'eye': #7e57c2,
+  'b_routines': #6200ea,
+  'b_events': #c51162,
+  'b_triggers': #0091ea,
+  'b_relations': #00796b,
+  'centralColumns': #f57f17
+);
+
+@media (prefers-color-scheme: light) {
+  @keyframes miami-glitch-light {
+    0% {
+      filter: drop-shadow(2px 0 $light-purple-soft);
+      transform: translateX(0);
+    }
+
+    33% {
+      filter: drop-shadow(-2px 0 $light-purple-soft);
+      transform: translateX(-2px);
+    }
+
+    66% {
+      filter: drop-shadow(1px 0 $light-purple);
+      transform: translateX(1px);
+    }
+
+    100% {
+      filter: none;
+      transform: translateX(0);
+    }
+  }
+
+  html,
+  body {
+    background-color: $light-page !important;
+    color: $light-text;
+  }
+
+  // Navigation panel
+  #pma_navigation {
+    background: $light-surface-alt !important;
+    border-right: 1px solid $light-border !important;
+  }
+
+  #pma_navigation_content,
+  #pma_navigation_tree,
+  #pma_navigation_tree_content,
+  #pma_navigation_tree a {
+    background: transparent;
+    color: $light-text-muted;
+  }
+
+  #pma_navigation_tree a:hover,
+  #pma_navigation_tree .selected > a,
+  #pma_navigation_tree li.selected > a {
+    color: $light-purple;
+  }
+
+  #pma_navigation_tree .selected,
+  #pma_navigation_tree li.selected {
+    background: rgba($light-purple, 0.1);
+    border-left-color: $light-purple;
+  }
+
+  #pma_navigation_tree li.activePointer,
+  #pma_navigation_tree li.selected,
+  #pma_navigation_tree li:hover {
+    background-color: rgba($light-purple, 0.14) !important;
+    color: $light-text !important;
+  }
+
+  #pma_navigation_tree li:hover > a,
+  #pma_navigation_tree li.activePointer > a,
+  #pma_navigation_tree li.selected > a {
+    color: $light-purple !important;
+  }
+
+  #pma_navigation_collapser {
+    background: $light-surface;
+    color: $light-purple;
+    border-color: rgba($light-purple, 0.5);
+    box-shadow: 0 0 6px rgba($light-purple, 0.2);
+
+    &:hover {
+      background: $light-purple;
+      color: #fff;
+    }
+  }
+
+  // Top bar and tabs
+  #topmenu {
+    @each $icon, $color in $topmenu-icon-colors-light {
+      .ic_#{$icon} {
+        color: $color;
+      }
+    }
+  }
+
+  #topmenu,
+  #topmenu li,
+  .navbar,
+  .navbar.bg-light,
+  .navbar-nav .nav-item,
+  .navbar-nav .nav-item:hover,
+  .navbar-nav .nav-item.active,
+  .nav-tabs {
+    background: $light-surface-header !important;
+    background-image: none !important;
+    border-color: $light-border !important;
+  }
+
+  #topmenu a,
+  .nav-tabs .nav-link,
+  .navbar a {
+    color: $light-text-muted;
+    background: transparent;
+  }
+
+  #topmenu a:hover,
+  .nav-tabs .nav-link:hover,
+  .breadcrumb a:hover {
+    color: $light-purple;
+  }
+
+  #topmenu a.active,
+  #topmenu li.active a,
+  .nav-tabs .nav-link.active {
+    color: $light-purple;
+    border-bottom: 2px solid $light-purple;
+    background: rgba($light-purple, 0.1);
+    box-shadow: inset 0 -2px 0 $light-purple;
+  }
+
+  // Links and headings
+  a,
+  a:hover {
+    color: $light-purple;
+  }
+
+  h1,
+  h2 {
+    color: $light-text !important;
+    text-shadow: none !important;
+  }
+
+  h3,
+  h4,
+  .navbar-brand {
+    color: $light-purple;
+    text-shadow: none !important;
+  }
+
+  hr {
+    background-color: $light-border;
+    color: $light-border;
+  }
+
+  // Cards, legends and fieldsets
+  .card,
+  fieldset,
+  .card-footer,
+  .card-body {
+    color: $light-text;
+  }
+
+  #maincontainer .card {
+    background-color: $light-surface !important;
+    background-image: none !important;
+    border-color: $light-border !important;
+    border-left: 3px solid $light-purple !important;
+    box-shadow: 0 1px 4px rgba($light-purple, 0.12) !important;
+  }
+
+  .card-footer {
+    background: $light-surface-header !important;
+    color: $light-purple;
+  }
+
+  #maincontainer .card-header,
+  #maincontainer .card-header:first-child,
+  .card-header,
+  legend {
+    background: $light-surface-header !important;
+    background-image: none !important;
+    border-color: $light-border !important;
+    border-bottom: 2px solid $light-purple-soft !important;
+    color: $light-purple !important;
+    text-shadow: none !important;
+    box-shadow: none !important;
+
+    &:hover {
+      animation: miami-glitch-light 0.45s steps(3, end);
+    }
+  }
+
+  legend {
+    border: 1px solid $light-purple-soft !important;
+    border-left: 3px solid $light-purple !important;
+    box-shadow: none !important;
+  }
+
+  fieldset {
+    background: $light-surface !important;
+    background-image: none !important;
+    border-color: $light-border !important;
+    border-left: 3px solid $light-purple !important;
+    box-shadow: 0 1px 4px rgba($light-purple, 0.1) !important;
+    color: $light-text !important;
+  }
+
+  fieldset label,
+  .pma-fieldset label,
+  label {
+    color: $light-text !important;
+  }
+
+  // Tables
+  table,
+  .table {
+    --bs-table-bg: #{$light-surface};
+    --bs-table-striped-bg: #{$light-surface-alt};
+    --bs-table-accent-bg: transparent;
+    --bs-table-hover-bg: #{rgba($light-purple, 0.08)};
+    --bs-table-color: #{$light-text};
+    --bs-table-hover-color: #{$light-text};
+    --bs-table-border-color: #{$light-border};
+    background-color: $light-surface;
+    color: $light-text;
+  }
+
+  table th,
+  .table th,
+  table thead th,
+  .table thead th {
+    background: $light-surface-header !important;
+    background-image: none !important;
+    color: $light-purple !important;
+    border-color: $light-border !important;
+    border-right: 1px solid $light-border !important;
+    text-shadow: none !important;
+  }
+
+  table td,
+  .table td {
+    border-color: $light-border;
+  }
+
+  table tbody td,
+  .table tbody td {
+    background-color: $light-surface;
+    color: $light-text;
+  }
+
+  table tbody tr:nth-child(even) td,
+  .table tbody tr:nth-child(even) td {
+    background-color: $light-surface-alt;
+  }
+
+  table tbody tr:hover td,
+  .table tbody tr:hover td,
+  table tbody td.pointer,
+  table tbody td.marker,
+  table tbody tr.marked td {
+    background-color: rgba($light-purple, 0.08) !important;
+    color: $light-text !important;
+  }
+
+  // Fields and form controls
+  input[type=text],
+  input[type=password],
+  input[type=number],
+  input[type=date],
+  textarea,
+  select,
+  input,
+  .tblFooters,
+  #sqlquerycontainer,
+  #tableslistcontainer,
+  .searchclause,
+  .pma_drop_result,
+  .pma_sql_import_status,
+  .pma_sql_import_status div li,
+  .form-control,
+  .form-select {
+    background: $light-surface !important;
+    background-image: none !important;
+    color: $light-text !important;
+    border-color: $light-border !important;
+  }
+
+  .form-control:disabled,
+  .form-select:disabled {
+    background: $light-surface-alt !important;
+    color: $light-text-muted !important;
+  }
+
+  input[type=text]:hover,
+  input[type=text]:focus,
+  input[type=password]:hover,
+  input[type=password]:focus,
+  input[type=number]:hover,
+  input[type=number]:focus,
+  input[type=date]:hover,
+  input[type=date]:focus,
+  textarea:focus,
+  input:focus,
+  select:focus {
+    background: $light-surface-alt !important;
+    border-color: $light-purple !important;
+  }
+
+  .btn:focus,
+  .form-control:focus,
+  .form-select:focus {
+    box-shadow: 0 0 0 0.2rem rgba($light-purple, 0.2);
+  }
+
+  select option {
+    background-color: $light-surface;
+    color: $light-text;
+  }
+
+  // Console and SQL editor
+  #pma_console,
+  #pma_console .content,
+  #pma_console .query_history,
+  #pma_console .CodeMirror,
+  #pma_console .CodeMirror-gutters,
+  .CodeMirror,
+  .CodeMirror-scroll,
+  .CodeMirror-gutters,
+  .CodeMirror-gutter-filler,
+  .CodeMirror-scrollbar-filler,
+  .CodeMirror-lines,
+  .CodeMirror-code,
+  .CodeMirror-code pre,
+  .CodeMirror pre.CodeMirror-line {
+    background: $light-surface !important;
+    background-image: none !important;
+    color: $light-text !important;
+  }
+
+  #maincontainer ul li,
+  #maincontainer ul li span,
+  #maincontainer ul li a {
+    color: $light-text-muted !important;
+    text-shadow: none !important;
+  }
+
+  #pma_console {
+    box-shadow: 0 -1px 0 $light-purple-soft;
+  }
+
+  #pma_console .toolbar {
+    background: $light-surface-header !important;
+    background-image: none !important;
+    border-top: 1px solid $light-border;
+    color: $light-text;
+
+    span,
+    .text,
+    .button {
+      color: $light-text;
+    }
+  }
+
+  #pma_console .message span.action:hover,
+  #pma_console .toolbar .button:hover,
+  #pma_console .toolbar .button.active,
+  #pma_console .switch_button:hover {
+    background: rgba($light-purple, 0.12) !important;
+    color: $light-purple !important;
+  }
+
+  .CodeMirror {
+    border: 1px solid $light-border !important;
+  }
+
+  .CodeMirror-gutters {
+    border-right: 1px solid $light-border !important;
+  }
+
+  .CodeMirror-linenumber {
+    color: $light-text-muted !important;
+  }
+
+  .CodeMirror-cursor {
+    border-left-color: $light-text !important;
+  }
+
+  .CodeMirror-selected,
+  .CodeMirror-focused .CodeMirror-selected {
+    background: rgba($light-purple, 0.18) !important;
+  }
+
+  .CodeMirror-activeline-background {
+    background: rgba($light-purple, 0.06) !important;
+  }
+
+  .cm-s-default span.cm-keyword {
+    color: $light-purple !important;
+  }
+
+  .cm-s-default span.cm-string {
+    color: #be185d !important;
+  }
+
+  .cm-s-default span.cm-number,
+  .cm-s-default span.cm-atom {
+    color: $light-purple-dark !important;
+  }
+
+  .cm-s-default span.cm-comment {
+    color: #7c7490 !important;
+  }
+
+  // SQL result and query blocks
+  .result_query div.sqlOuter,
+  #PMA_slidingMessage code.sql,
+  div.sqlvalidate,
+  code.sql {
+    background: $light-surface-alt !important;
+    border: 1px solid $light-border;
+    color: $light-text !important;
+
+    a {
+      color: $light-purple !important;
+    }
+  }
+
+  // Buttons
+  #maincontainer input[type=submit],
+  #maincontainer input[type=button],
+  #maincontainer button.btn {
+    background: $light-surface-header !important;
+    background-image: none !important;
+    border: 1px solid $light-purple-soft !important;
+    color: $light-purple !important;
+    text-shadow: none !important;
+
+    &:hover {
+      background: $light-purple !important;
+      border-color: $light-purple !important;
+      color: #fff !important;
+    }
+  }
+
+  #page_content .btn.btn-secondary,
+  #page_content .btn.btn-primary,
+  #page_content input.button {
+    background: $light-surface-header !important;
+    background-image: none !important;
+    border: 1px solid $light-purple-soft !important;
+    color: $light-purple !important;
+    text-shadow: none !important;
+
+    &:hover,
+    &:focus {
+      background: $light-purple !important;
+      border-color: $light-purple !important;
+      color: #fff !important;
+    }
+  }
+
+  #page_content .input-group-text,
+  #page_content .btn:disabled,
+  #page_content input.button:disabled {
+    background: $light-surface-alt !important;
+    background-image: none !important;
+    border-color: $light-border !important;
+    color: $light-text-muted !important;
+    opacity: 1 !important;
+  }
+
+  #pma_navigation button,
+  #pma_navigation input[type=button],
+  #pma_navigation input[type=submit],
+  #pma_navigation .btn,
+  #pma_navigation .ui-button {
+    background: $light-purple !important;
+    background-image: none !important;
+    border-color: $light-purple !important;
+    color: #fff !important;
+    text-shadow: none !important;
+    box-shadow: none !important;
+  }
+
+  #pma_navigation button:hover,
+  #pma_navigation button:focus,
+  #pma_navigation input[type=button]:hover,
+  #pma_navigation input[type=button]:focus,
+  #pma_navigation input[type=submit]:hover,
+  #pma_navigation .btn:hover,
+  #pma_navigation .btn:focus,
+  #pma_navigation .ui-button:hover,
+  #pma_navigation .ui-button:focus,
+  #pma_navigation .ui-state-hover,
+  #pma_navigation .ui-state-focus {
+    background: $light-purple-dark !important;
+    background-image: none !important;
+    border-color: $light-purple-dark !important;
+    color: #fff !important;
+  }
+
+  .pagination .page-link,
+  .page-item .page-link {
+    background-color: $light-surface;
+    border-color: $light-border;
+    color: $light-purple;
+  }
+
+  .pagination .page-item.active .page-link {
+    background-color: $light-purple;
+    border-color: $light-purple;
+    color: #fff;
+  }
+
+  progress,
+  .progress-bar {
+    background-color: $light-purple;
+  }
+
+  // Alerts, breadcrumbs and modals
+  .alert {
+    background-color: $light-surface-header !important;
+    background-image: none !important;
+    border-color: $light-border !important;
+    color: $light-text !important;
+  }
+
+  .breadcrumb,
+  .breadcrumb-navbar {
+    background-color: $light-surface-alt !important;
+    background-image: none !important;
+  }
+
+  .modal-content {
+    background-color: $light-surface;
+    border-color: $light-border;
+    color: $light-text;
+  }
+
+  .modal-header,
+  .modal-footer {
+    background-color: $light-surface-header;
+    border-color: $light-border;
+  }
+
+  .separator,
+  .toggleOn,
+  #maincontainer .separator {
+    color: $light-text-muted !important;
+    text-shadow: none !important;
+  }
+
+  #pma_console .toolbar .button,
+  #pma_console .toolbar span {
+    color: $light-text !important;
+  }
+
+  #pma_navigation_tree a,
+  #pma_navigation_tree span,
+  #pma_navigation_tree .text {
+    color: $light-text !important;
+  }
+
+  .breadcrumb a,
+  .breadcrumb a:visited,
+  #topmenu a {
+    color: $light-text-muted !important;
+  }
+
+  .breadcrumb a:hover,
+  #topmenu a:hover {
+    color: $light-purple !important;
+  }
+
+  .nav-pills .nav-link:hover,
+  .nav-pills .nav-link:focus {
+    background-color: $light-surface-header !important;
+    color: $light-purple !important;
+  }
+
+  .tooltip {
+    background: $light-surface-header !important;
+    border: 1px solid $light-border;
+    color: $light-text !important;
+    opacity: 1 !important;
+  }
+
+  .cCpy {
+    background: $light-surface-header !important;
+    border: 1px solid $light-border;
+    color: $light-purple !important;
+  }
+
+  .console_dark_theme,
+  .console_dark_theme .CodeMirror-wrap {
+    background: $light-surface !important;
+    color: $light-text !important;
+  }
+
+  .small_tab {
+    background-color: $light-surface-header !important;
+    color: $light-purple !important;
+  }
+}

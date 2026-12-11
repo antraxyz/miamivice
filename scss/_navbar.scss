@@ -11,6 +11,43 @@
   vertical-align: -3px;
 }
 
+// Top bar tabs (server, database and table levels): one RGB-style color per icon
+$topmenu-icon-colors: (
+  's_db': #ff1744,
+  'b_import': #ff6d00,
+  'b_export': #ffc400,
+  's_tbl': #c6ff00,
+  'b_sql': #00e676,
+  's_vars': #1de9b6,
+  'b_tblops': #00e5ff,
+  's_asci': #00b0ff,
+  's_status': #448aff,
+  'b_plugin': #3d5afe,
+  's_rights': #d500f9,
+  'b_engine': #ff4ddb,
+  's_replication': #ff80ab,
+  'b_props': #ff3d00,
+  'b_browse': #eeff41,
+  'b_search': #18ffff,
+  'b_insrow': #69f0ae,
+  'b_tblexport': #ffab40,
+  'b_tblimport': #ff4081,
+  'eye': #b388ff,
+  'b_routines': #7c4dff,
+  'b_events': #e040fb,
+  'b_triggers': #40c4ff,
+  'b_relations': #64ffda,
+  'centralColumns': #ffff8d
+);
+
+#topmenu {
+  @each $icon, $color in $topmenu-icon-colors {
+    .ic_#{$icon} {
+      color: $color;
+    }
+  }
+}
+
 .navbar-nav .nav-item {
   background: linear-gradient(#fff, #dcdcdc);
   border-right: 1px solid #fff;
