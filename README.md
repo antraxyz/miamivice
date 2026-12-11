@@ -23,7 +23,15 @@ $cfg['ThemeDefault'] = 'miamivice';
 
 ## Development
 
-Compile `scss/theme.scss` with a Sass compiler that resolves the Bootstrap 5 SCSS sources, and write the output to `css/theme.css` and `css/theme.rtl.css`.
+The stylesheets are built from `scss/theme.scss` using Bootstrap 5.2.3 SCSS sources, which must be resolvable by the Sass compiler (for example, install `bootstrap@5.2.3` and pass its `node_modules` directory as a load path to `sass`).
+
+```sh
+npm install sass@1.109.0 bootstrap@5.2.3 rtlcss@4.4.0
+npx sass --no-source-map --load-path=node_modules scss/theme.scss css/theme.css
+npx rtlcss css/theme.css css/theme.rtl.css
+```
+
+`css/theme.rtl.css` is generated from `css/theme.css` with `rtlcss`, so regenerate both files after changing any SCSS.
 
 ## License
 
