@@ -1,0 +1,7 @@
+.idea/
+.vscode/
+node_modules/
+*.swp
+*~
+.DS_Store
+Thumbs.db

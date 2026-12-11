@@ -1,0 +1,526 @@
+// Dark overrides applied last, so the Miami palette wins over the light base styles
+
+html,
+body {
+  background-color: $navi-background;
+  color: $main-color;
+}
+
+#pma_navigation {
+  background: $navi-background;
+  border-right: 1px solid $table-border-color;
+  box-shadow: none;
+}
+
+#pma_navigation_content,
+#pma_navigation_tree,
+#pma_navigation_tree_content {
+  background: transparent;
+  color: $navi-color;
+}
+
+a {
+  color: $link-color;
+
+  &:hover {
+    color: $link-hover-color;
+  }
+}
+
+#topmenu,
+#topmenu li,
+.navbar,
+.nav-tabs {
+  background: $navi-background;
+  background-image: none;
+  border-color: $table-border-color;
+}
+
+#topmenu a,
+.nav-tabs .nav-link,
+.navbar a {
+  color: $navbar-light-color;
+  background: transparent;
+  background-image: none;
+}
+
+#topmenu a:hover,
+.nav-tabs .nav-link:hover {
+  color: $navbar-light-hover-color;
+}
+
+#topmenu a.active,
+.nav-tabs .nav-link.active {
+  color: $navbar-light-active-color;
+  border-bottom: 2px solid $primary;
+}
+
+.card,
+fieldset,
+.card-header,
+.card-footer {
+  background-color: $card-bg;
+  background-image: none;
+  border-color: $card-border-color;
+  color: $main-color;
+}
+
+.card-header,
+legend {
+  background-color: $card-cap-bg;
+  background-image: none;
+  color: $secondary;
+}
+
+table,
+.table {
+  background-color: $table-bg;
+  color: $main-color;
+}
+
+table th,
+.table th {
+  background: $table-head-bg;
+  background-image: none;
+  color: $table-head-color;
+  border-color: $table-border-color;
+}
+
+table td,
+.table td {
+  border-color: $table-border-color;
+}
+
+input,
+select,
+textarea {
+  background-color: $navi-background;
+  background-image: none;
+  color: $main-color;
+  border: 1px solid $table-border-color;
+  border-radius: $border-radius;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: $primary;
+  outline: none;
+}
+
+.form-control,
+.form-select {
+  background-color: $navi-background;
+  color: $main-color;
+  border: 1px solid $table-border-color;
+}
+
+.form-control:disabled,
+.form-select:disabled {
+  background-color: $card-bg;
+  color: $navbar-light-disabled-color;
+}
+
+select option {
+  background-color: $navi-background;
+  color: $main-color;
+}
+
+.card li,
+.card-body li,
+.card-body p {
+  color: $main-color;
+}
+
+.alert {
+  background-color: $card-bg;
+  background-image: none;
+  border-color: $table-border-color;
+  color: $main-color;
+}
+
+.breadcrumb,
+.breadcrumb-navbar {
+  background-color: $breadcrumb-navbar-bg;
+  background-image: none;
+}
+
+.pagination .page-link,
+.page-item .page-link {
+  background-color: $card-bg;
+  background-image: none;
+  border-color: $pagination-border-color;
+  color: $primary;
+}
+
+.pagination .page-item.active .page-link {
+  background-color: $primary;
+  border-color: $primary;
+  color: #fff;
+}
+
+.modal-content {
+  background-color: $card-bg;
+  border-color: $card-border-color;
+  color: $main-color;
+}
+
+.modal-header,
+.modal-footer {
+  background-color: $card-cap-bg;
+  border-color: $card-border-color;
+}
+
+// Pink accents, as in the OpenClaw reference
+.card-header {
+  border-bottom: 2px solid $secondary;
+}
+
+// No text shadows on letters
+*,
+*::before,
+*::after {
+  text-shadow: none !important;
+}
+
+h1,
+h2,
+h3,
+h4,
+.navbar-brand {
+  color: $primary;
+}
+
+#pma_navigation_tree a:hover,
+#pma_navigation_tree .selected > a,
+#pma_navigation_tree li.selected > a {
+  color: $primary;
+}
+
+#pma_navigation_tree .selected,
+#pma_navigation_tree li.selected {
+  background: rgba($primary, 0.12);
+  border-left: 3px solid $primary;
+}
+
+.btn:focus,
+.form-control:focus,
+.form-select:focus {
+  box-shadow: 0 0 0 0.2rem rgba($primary, 0.35);
+}
+
+progress,
+.progress-bar {
+  background-color: $primary;
+}
+
+a {
+  color: $primary;
+}
+
+#topmenu a:hover,
+.nav-tabs .nav-link:hover,
+#pma_navigation_tree a:hover,
+.breadcrumb a:hover {
+  color: $primary;
+}
+
+#topmenu a.active,
+#topmenu li.active a,
+.nav-tabs .nav-link.active {
+  color: $primary;
+  border-bottom: 2px solid $primary;
+  background: rgba($primary, 0.12);
+}
+
+#pma_navigation_tree a {
+  color: $navi-color;
+}
+
+// Top bar without white gradients or borders
+.navbar.bg-light,
+.navbar-nav .nav-item,
+.navbar-nav .nav-item:hover,
+.navbar-nav .nav-item.active {
+  background: $navi-background !important;
+  background-image: none !important;
+  border-color: $table-border-color !important;
+  box-shadow: none;
+}
+
+// Card headers in cyan blue instead of white/grey
+.card-header,
+#maincontainer .card-header {
+  background: rgba($secondary, 0.22) !important;
+  background-image: none !important;
+  border-bottom: 2px solid $secondary !important;
+  color: $secondary !important;
+  position: static !important;
+  top: auto !important;
+  width: auto !important;
+  max-width: none !important;
+  margin: 0 !important;
+  border-top: 0 !important;
+  border-left: 0 !important;
+  border-right: 0 !important;
+  box-shadow: none !important;
+}
+
+// Fieldsets with a legend: the legend box replaces the top border, so no line crosses the title
+fieldset:has(> legend) {
+  border-top: 0 !important;
+}
+
+legend {
+  position: relative;
+  z-index: 1;
+  float: none;
+  max-width: 100%;
+  margin: 0 0 0 1em;
+  padding: 2px 10px;
+  line-height: 1.5;
+  background: mix($secondary, $navi-background, 22%) !important;
+  background-image: none !important;
+  border: 1px solid $secondary !important;
+  border-radius: $border-radius;
+  box-shadow: none !important;
+  color: $secondary !important;
+}
+
+.card,
+.card-body,
+.card-footer {
+  background-color: transparent !important;
+  background-image: none !important;
+}
+
+.card {
+  border: 1px solid $secondary !important;
+}
+
+// Recent and favorite buttons in the navigation panel in cyan
+#pma_navigation button,
+#pma_navigation input[type=button],
+#pma_navigation input[type=submit],
+#pma_navigation .btn,
+#pma_navigation .ui-button {
+  background: $secondary !important;
+  background-image: none !important;
+  border-color: $secondary !important;
+  color: $navi-background !important;
+  text-shadow: none !important;
+}
+
+#pma_navigation button:hover,
+#pma_navigation input[type=button]:hover,
+#pma_navigation .btn:hover,
+#pma_navigation .ui-button:hover {
+  background: $primary !important;
+  border-color: $primary !important;
+  color: #fff !important;
+}
+
+// Console in black with a dark purple tint
+#pma_console,
+#pma_console .content,
+#pma_console .query_history,
+#pma_console .CodeMirror,
+#pma_console .CodeMirror-gutters {
+  background: $console-bg !important;
+  background-image: none !important;
+  color: $main-color;
+}
+
+#pma_console .toolbar {
+  background: $console-toolbar-bg !important;
+  background-image: none !important;
+  border-top: solid 1px $console-border-color;
+  color: $main-color;
+
+  span,
+  .text,
+  .button {
+    color: $main-color;
+  }
+}
+
+// Light fields and panels from the base styles, standardized with the dark background
+input[type=text],
+input[type=password],
+input[type=number],
+input[type=date],
+textarea,
+select,
+.tblFooters,
+#sqlquerycontainer,
+#tableslistcontainer,
+.searchclause,
+.pma_drop_result,
+.pma_sql_import_status,
+.pma_sql_import_status div li {
+  background: $navi-background !important;
+  background-image: none !important;
+  color: $main-color !important;
+  border-color: $table-border-color !important;
+}
+
+input[type=text]:hover,
+input[type=text]:focus,
+input[type=password]:hover,
+input[type=password]:focus,
+input[type=number]:hover,
+input[type=number]:focus,
+input[type=date]:hover,
+input[type=date]:focus,
+textarea:focus {
+  background: $card-bg !important;
+  border-color: $primary !important;
+}
+
+// Fieldsets (Pesquisar, Operações, etc.) on the dark background, with readable labels
+fieldset,
+.pma-fieldset,
+.pma-fieldset .pma-fieldset,
+.pma-fieldset.tblFooters {
+  background: $card-bg !important;
+  background-image: none !important;
+  border-color: rgba($secondary, 0.45) !important;
+  box-shadow: none !important;
+  color: $main-color !important;
+}
+
+fieldset label,
+.pma-fieldset label,
+label {
+  color: $main-color !important;
+}
+
+// Buttons in the main area in cyan, with pink on hover
+#maincontainer input[type=submit],
+#maincontainer input[type=button],
+#maincontainer button.btn {
+  background: rgba($secondary, 0.22) !important;
+  background-image: none !important;
+  border: 1px solid $secondary !important;
+  color: $main-color !important;
+  text-shadow: none !important;
+
+  &:hover {
+    background: $primary !important;
+    border-color: $primary !important;
+    color: #fff !important;
+  }
+}
+
+// Sidebar collapse arrow in pink, instead of the light grey default
+#pma_navigation_collapser {
+  background: $navi-background;
+  color: $primary;
+  border: 1px solid $primary;
+  text-shadow: none;
+  filter: none;
+
+  &:hover {
+    background: $primary;
+    color: #fff;
+  }
+}
+
+// Table headers in dark purple instead of the white gradient from _tables
+.table thead th,
+table thead th,
+.table th,
+table th {
+  background: #1a1030 !important;
+  background-image: none !important;
+  border-right: 1px solid #2e1f4a !important;
+  color: $th-color !important;
+  text-shadow: none !important;
+}
+
+// SQL and main-area buttons: lighter black instead of the white Bootstrap/base background
+#page_content .btn.btn-secondary,
+#page_content .btn.btn-primary,
+#page_content input.button {
+  background: $button-dark-bg !important;
+  background-image: none !important;
+  border: 1px solid rgba($secondary, 0.45) !important;
+  color: $main-color !important;
+  text-shadow: none !important;
+
+  &:hover,
+  &:focus {
+    background: $button-dark-hover-bg !important;
+    border-color: $primary !important;
+    color: #fff !important;
+  }
+}
+
+// Delimiter label and disabled buttons in the SQL tab: dark instead of light grey/white
+#page_content .input-group-text,
+#page_content .btn:disabled,
+#page_content input.button:disabled {
+  background: $button-dark-bg !important;
+  background-image: none !important;
+  border-color: rgba($secondary, 0.45) !important;
+  color: $main-color !important;
+  opacity: 1 !important;
+}
+
+// SQL editor (CodeMirror) in the same dark tone as the console: codemirror.css paints it white
+.CodeMirror,
+.CodeMirror-scroll,
+.CodeMirror-gutters,
+.CodeMirror-gutter-filler,
+.CodeMirror-scrollbar-filler,
+.CodeMirror-lines,
+.CodeMirror-code,
+.CodeMirror-code pre,
+.CodeMirror pre.CodeMirror-line {
+  background-color: $console-bg !important;
+  background-image: none !important;
+}
+
+.CodeMirror {
+  color: $main-color !important;
+  border: 1px solid $console-border-color !important;
+}
+
+.CodeMirror-gutters {
+  border-right: 1px solid $console-border-color !important;
+}
+
+.CodeMirror-linenumber {
+  color: $main-color !important;
+  opacity: 0.6;
+}
+
+.CodeMirror-cursor {
+  border-left-color: $main-color !important;
+}
+
+.CodeMirror-selected,
+.CodeMirror-focused .CodeMirror-selected {
+  background: rgba($secondary, 0.3) !important;
+}
+
+.CodeMirror-activeline-background {
+  background: rgba($primary, 0.08) !important;
+}
+
+.cm-s-default span.cm-keyword {
+  color: $primary !important;
+}
+
+.cm-s-default span.cm-string {
+  color: $secondary !important;
+}
+
+.cm-s-default span.cm-number,
+.cm-s-default span.cm-atom {
+  color: #c4b5fd !important;
+}
+
+.cm-s-default span.cm-comment {
+  color: #8b8497 !important;
+}

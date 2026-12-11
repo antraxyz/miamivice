@@ -1,0 +1,9 @@
+{
+    "name": "miamivice",
+    "version": "1.0.0",
+    "description": "Miami Vice / GTA 6 theme for phpMyAdmin 5.2",
+    "author": "antrax",
+    "url": "",
+    "supports": ["5.2"],
+    "license": "GPL-2.0-only"
+}
